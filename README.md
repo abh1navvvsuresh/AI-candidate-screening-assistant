@@ -1,2 +1,0 @@
-# AI candidate screening assistant
-

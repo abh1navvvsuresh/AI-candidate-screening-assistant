@@ -1,0 +1,25 @@
+# Virtual Environment
+.venv/
+
+# Environment Variables
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# VS Code
+.vscode/
+
+# Logs
+logs/*.csv
+logs/*.json
+
+# Generated Reports
+outputs/*.pdf
+outputs/*.json
+outputs/*.md
+
+# macOS
+.DS_Store
